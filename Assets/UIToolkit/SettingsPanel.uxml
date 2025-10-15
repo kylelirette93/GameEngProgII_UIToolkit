@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/UIToolkit/styles.uss?fileID=7433441132597879392&amp;guid=3f378ae6fe891a449b3e79b66b71868e&amp;type=3#styles" />
+    <ui:VisualElement name="root" style="flex-grow: 1;">
+        <ui:Label tabindex="-1" text="Settings" parse-escape-sequences="true" display-tooltip-when-elided="true" name="title" />
+        <ui:Button text="Play Game" parse-escape-sequences="true" display-tooltip-when-elided="true" name="Play" class="custom-button" />
+        <ui:Button text="Options" parse-escape-sequences="true" display-tooltip-when-elided="true" name="Options" />
+        <ui:Button text="Quit Game" parse-escape-sequences="true" display-tooltip-when-elided="true" name="Quit" />
+        <ui:Slider label="Volume" high-value="100" name="VolumeSlider" />
+    </ui:VisualElement>
+</ui:UXML>

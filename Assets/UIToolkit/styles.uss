@@ -1,0 +1,42 @@
+#root
+{
+	align-items: center;
+}
+
+#title
+{
+	font-size: 64px;
+	text-shadow: 2px 2px 2px black;
+	color: white;
+}
+
+Button
+{
+	font-size: 24px;
+	background-color: lightblue;
+	border-radius: 8px;
+	border: 2px solid black;
+	color: black;
+}
+
+Button:hover 
+{
+	background-color: grey;
+}
+
+.custom-button:
+{
+	font-size: 24px;
+	background-color: black;
+	color: lightblue;
+}
+
+Slider
+{
+	width: 300px;
+}
+
+Slider:label
+{
+	font-size: 24px;
+}
